@@ -1,5 +1,5 @@
 {
- "fetched": "2026-11-16",
+ "fetched": "2026-11-23",
  "releases": [
   {
    "source": "deezer",
@@ -10650,6 +10650,27 @@
   },
   {
    "source": "jiosaavn",
+   "title": "SRI RAGHAVENDRA MANASASMARAMI",
+   "year": 2025,
+   "date": null,
+   "language": "kannada",
+   "label": "Bhakthi Music Channel",
+   "type": "album",
+   "links": {
+    "jiosaavn": "https://www.jiosaavn.com/album/sri-raghavendra-manasasmarami/FKPIADZOUiU_"
+   },
+   "tracks": [
+    {
+     "title": "SRI RAGHAVENDRA MANASASMARAMI",
+     "ramu_sings": true,
+     "links": {
+      "jiosaavn": "https://www.jiosaavn.com/song/sri-raghavendra-manasasmarami/LwlccjtTTl0"
+     }
+    }
+   ]
+  },
+  {
+   "source": "jiosaavn",
    "title": "SRI ANJANEYA MANASA SMARAMI",
    "year": 2025,
    "date": null,
@@ -10692,21 +10713,105 @@
   },
   {
    "source": "jiosaavn",
-   "title": "SRI RAGHAVENDRA MANASASMARAMI",
+   "title": "Bhakthaprahalladha Sri Narasimha",
    "year": 2025,
    "date": null,
-   "language": "kannada",
-   "label": "Bhakthi Music Channel",
+   "language": "telugu",
+   "label": "Jayasindoor Entertainments",
    "type": "album",
    "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/sri-raghavendra-manasasmarami/FKPIADZOUiU_"
+    "jiosaavn": "https://www.jiosaavn.com/album/bhakthaprahalladha-sri-narasimha/xAzEdVsSUzU_"
    },
    "tracks": [
     {
-     "title": "SRI RAGHAVENDRA MANASASMARAMI",
+     "title": "Bhakthaprahalladha Sri Narasimha",
      "ramu_sings": true,
      "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/sri-raghavendra-manasasmarami/LwlccjtTTl0"
+      "jiosaavn": "https://www.jiosaavn.com/song/bhakthaprahalladha-sri-narasimha/JSkdWUBGYAA"
+     }
+    }
+   ]
+  },
+  {
+   "source": "jiosaavn",
+   "title": "Neevele Maaku Bhagyam Brahmayya",
+   "year": 2025,
+   "date": null,
+   "language": "telugu",
+   "label": "Jayasindoor Entertainments",
+   "type": "album",
+   "links": {
+    "jiosaavn": "https://www.jiosaavn.com/album/neevele-maaku-bhagyam-brahmayya/ZSwR4sO7q,Q_"
+   },
+   "tracks": [
+    {
+     "title": "Neevele Maaku Bhagyam Brahmayya",
+     "ramu_sings": true,
+     "links": {
+      "jiosaavn": "https://www.jiosaavn.com/song/neevele-maaku-bhagyam-brahmayya/Py8FWDFlZHU"
+     }
+    }
+   ]
+  },
+  {
+   "source": "jiosaavn",
+   "title": "Anjaneyaha Ganamrutam",
+   "year": 2025,
+   "date": null,
+   "language": "sanskrit",
+   "label": "Jayasindoor Entertainments",
+   "type": "album",
+   "links": {
+    "jiosaavn": "https://www.jiosaavn.com/album/anjaneyaha-ganamrutam/4KM-bfFJLC4_"
+   },
+   "tracks": [
+    {
+     "title": "Anjaneyaha Ganamrutam",
+     "ramu_sings": true,
+     "links": {
+      "jiosaavn": "https://www.jiosaavn.com/song/anjaneyaha-ganamrutam/PgFYHDtcTn0"
+     }
+    }
+   ]
+  },
+  {
+   "source": "jiosaavn",
+   "title": "Neelakanta Pahi Pahi",
+   "year": 2025,
+   "date": null,
+   "language": "telugu",
+   "label": "Jayasindoor Entertainments",
+   "type": "album",
+   "links": {
+    "jiosaavn": "https://www.jiosaavn.com/album/neelakanta-pahi-pahi/otiQkaGHLJo_"
+   },
+   "tracks": [
+    {
+     "title": "Neelakanta Pahi Pahi",
+     "ramu_sings": true,
+     "links": {
+      "jiosaavn": "https://www.jiosaavn.com/song/neelakanta-pahi-pahi/PS4NAgF,dgo"
+     }
+    }
+   ]
+  },
+  {
+   "source": "jiosaavn",
+   "title": "Sayeeshwara Mamu Brovara",
+   "year": 2025,
+   "date": null,
+   "language": "telugu",
+   "label": "Jayasindoor Entertainments",
+   "type": "album",
+   "links": {
+    "jiosaavn": "https://www.jiosaavn.com/album/sayeeshwara-mamu-brovara/DFigkSIh-Nk_"
+   },
+   "tracks": [
+    {
+     "title": "Sayeeshwara Mamu Brovara",
+     "ramu_sings": true,
+     "links": {
+      "jiosaavn": "https://www.jiosaavn.com/song/sayeeshwara-mamu-brovara/QxERVQB0Tn4"
      }
     }
    ]
@@ -10818,42 +10923,42 @@
   },
   {
    "source": "jiosaavn",
-   "title": "Pratyaksha Deva Grahapati Surya",
+   "title": "Maruthi Maruthi",
    "year": 2025,
    "date": null,
    "language": "telugu",
    "label": "Jayasindoor Entertainments",
    "type": "album",
    "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/pratyaksha-deva-grahapati-surya/FNuP5urzQrI_"
+    "jiosaavn": "https://www.jiosaavn.com/album/maruthi-maruthi/VEwWPiIZJ98_"
    },
    "tracks": [
     {
-     "title": "Pratyaksha Deva Grahapati Surya",
+     "title": "Maruthi Maruthi",
      "ramu_sings": true,
      "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/pratyaksha-deva-grahapati-surya/MjcbZhBoc2k"
+      "jiosaavn": "https://www.jiosaavn.com/song/maruthi-maruthi/Qw0mfQNIaGU"
      }
     }
    ]
   },
   {
    "source": "jiosaavn",
-   "title": "Sri Rama Rama Jaya Rama",
+   "title": "Sri Guru Sri Pothulurayya",
    "year": 2025,
    "date": null,
    "language": "telugu",
    "label": "Jayasindoor Entertainments",
    "type": "album",
    "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/sri-rama-rama-jaya-rama/XkryMoNFrUY_"
+    "jiosaavn": "https://www.jiosaavn.com/album/sri-guru-sri-pothulurayya/8tyTFOzhfjA_"
    },
    "tracks": [
     {
-     "title": "Sri Rama Rama Jaya Rama",
+     "title": "Sri Guru Sri Pothulurayya",
      "ramu_sings": true,
      "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/sri-rama-rama-jaya-rama/CQUyWEx6RHk"
+      "jiosaavn": "https://www.jiosaavn.com/song/sri-guru-sri-pothulurayya/IyZdVkZTQEc"
      }
     }
    ]
@@ -10923,48 +11028,6 @@
   },
   {
    "source": "jiosaavn",
-   "title": "Maruthi Maruthi",
-   "year": 2025,
-   "date": null,
-   "language": "telugu",
-   "label": "Jayasindoor Entertainments",
-   "type": "album",
-   "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/maruthi-maruthi/VEwWPiIZJ98_"
-   },
-   "tracks": [
-    {
-     "title": "Maruthi Maruthi",
-     "ramu_sings": true,
-     "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/maruthi-maruthi/Qw0mfQNIaGU"
-     }
-    }
-   ]
-  },
-  {
-   "source": "jiosaavn",
-   "title": "Sri Guru Sri Pothulurayya",
-   "year": 2025,
-   "date": null,
-   "language": "telugu",
-   "label": "Jayasindoor Entertainments",
-   "type": "album",
-   "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/sri-guru-sri-pothulurayya/8tyTFOzhfjA_"
-   },
-   "tracks": [
-    {
-     "title": "Sri Guru Sri Pothulurayya",
-     "ramu_sings": true,
-     "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/sri-guru-sri-pothulurayya/IyZdVkZTQEc"
-     }
-    }
-   ]
-  },
-  {
-   "source": "jiosaavn",
    "title": "Vaarahi Namavali",
    "year": 2025,
    "date": null,
@@ -10980,111 +11043,6 @@
      "ramu_sings": true,
      "links": {
       "jiosaavn": "https://www.jiosaavn.com/song/vaarahi-namavali/Iw4uUhNgeGo"
-     }
-    }
-   ]
-  },
-  {
-   "source": "jiosaavn",
-   "title": "Anjaneyaha Ganamrutam",
-   "year": 2025,
-   "date": null,
-   "language": "sanskrit",
-   "label": "Jayasindoor Entertainments",
-   "type": "album",
-   "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/anjaneyaha-ganamrutam/4KM-bfFJLC4_"
-   },
-   "tracks": [
-    {
-     "title": "Anjaneyaha Ganamrutam",
-     "ramu_sings": true,
-     "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/anjaneyaha-ganamrutam/PgFYHDtcTn0"
-     }
-    }
-   ]
-  },
-  {
-   "source": "jiosaavn",
-   "title": "Neelakanta Pahi Pahi",
-   "year": 2025,
-   "date": null,
-   "language": "telugu",
-   "label": "Jayasindoor Entertainments",
-   "type": "album",
-   "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/neelakanta-pahi-pahi/otiQkaGHLJo_"
-   },
-   "tracks": [
-    {
-     "title": "Neelakanta Pahi Pahi",
-     "ramu_sings": true,
-     "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/neelakanta-pahi-pahi/PS4NAgF,dgo"
-     }
-    }
-   ]
-  },
-  {
-   "source": "jiosaavn",
-   "title": "Sayeeshwara Mamu Brovara",
-   "year": 2025,
-   "date": null,
-   "language": "telugu",
-   "label": "Jayasindoor Entertainments",
-   "type": "album",
-   "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/sayeeshwara-mamu-brovara/DFigkSIh-Nk_"
-   },
-   "tracks": [
-    {
-     "title": "Sayeeshwara Mamu Brovara",
-     "ramu_sings": true,
-     "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/sayeeshwara-mamu-brovara/QxERVQB0Tn4"
-     }
-    }
-   ]
-  },
-  {
-   "source": "jiosaavn",
-   "title": "Bhakthaprahalladha Sri Narasimha",
-   "year": 2025,
-   "date": null,
-   "language": "telugu",
-   "label": "Jayasindoor Entertainments",
-   "type": "album",
-   "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/bhakthaprahalladha-sri-narasimha/xAzEdVsSUzU_"
-   },
-   "tracks": [
-    {
-     "title": "Bhakthaprahalladha Sri Narasimha",
-     "ramu_sings": true,
-     "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/bhakthaprahalladha-sri-narasimha/JSkdWUBGYAA"
-     }
-    }
-   ]
-  },
-  {
-   "source": "jiosaavn",
-   "title": "Neevele Maaku Bhagyam Brahmayya",
-   "year": 2025,
-   "date": null,
-   "language": "telugu",
-   "label": "Jayasindoor Entertainments",
-   "type": "album",
-   "links": {
-    "jiosaavn": "https://www.jiosaavn.com/album/neevele-maaku-bhagyam-brahmayya/ZSwR4sO7q,Q_"
-   },
-   "tracks": [
-    {
-     "title": "Neevele Maaku Bhagyam Brahmayya",
-     "ramu_sings": true,
-     "links": {
-      "jiosaavn": "https://www.jiosaavn.com/song/neevele-maaku-bhagyam-brahmayya/Py8FWDFlZHU"
      }
     }
    ]
@@ -11127,6 +11085,48 @@
      "ramu_sings": true,
      "links": {
       "jiosaavn": "https://www.jiosaavn.com/song/vaaniye-kalai-vaaniye/FFglaT8dBlw"
+     }
+    }
+   ]
+  },
+  {
+   "source": "jiosaavn",
+   "title": "Pratyaksha Deva Grahapati Surya",
+   "year": 2025,
+   "date": null,
+   "language": "telugu",
+   "label": "Jayasindoor Entertainments",
+   "type": "album",
+   "links": {
+    "jiosaavn": "https://www.jiosaavn.com/album/pratyaksha-deva-grahapati-surya/FNuP5urzQrI_"
+   },
+   "tracks": [
+    {
+     "title": "Pratyaksha Deva Grahapati Surya",
+     "ramu_sings": true,
+     "links": {
+      "jiosaavn": "https://www.jiosaavn.com/song/pratyaksha-deva-grahapati-surya/MjcbZhBoc2k"
+     }
+    }
+   ]
+  },
+  {
+   "source": "jiosaavn",
+   "title": "Sri Rama Rama Jaya Rama",
+   "year": 2025,
+   "date": null,
+   "language": "telugu",
+   "label": "Jayasindoor Entertainments",
+   "type": "album",
+   "links": {
+    "jiosaavn": "https://www.jiosaavn.com/album/sri-rama-rama-jaya-rama/XkryMoNFrUY_"
+   },
+   "tracks": [
+    {
+     "title": "Sri Rama Rama Jaya Rama",
+     "ramu_sings": true,
+     "links": {
+      "jiosaavn": "https://www.jiosaavn.com/song/sri-rama-rama-jaya-rama/CQUyWEx6RHk"
      }
     }
    ]
